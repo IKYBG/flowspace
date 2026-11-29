@@ -103,7 +103,7 @@ if (existsSync(SORTIE)) rmSync(SORTIE, { recursive: true, force: true, maxRetrie
 mkdirSync(SORTIE, { recursive: true });
 writeFileSync(`${SORTIE}/index.html`, out);
 
-for (const actif of ['manifest.json', 'sw.js', 'logo.png', 'bg.png', 'bg2.png', 'icons', 'assets']) {
+for (const actif of ['manifest.json', 'sw.js', 'robots.txt', 'sitemap.xml', 'logo.png', 'bg.png', 'bg2.png', 'icons', 'assets']) {
   if (existsSync(actif)) cpSync(actif, `${SORTIE}/${actif}`, { recursive: true });
 }
 
